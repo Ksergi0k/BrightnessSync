@@ -1,0 +1,6 @@
+*.exe
+check.txt
+*.pdb
+bin/
+obj/
+.vs/
